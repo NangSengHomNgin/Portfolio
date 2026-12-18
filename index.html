@@ -63,10 +63,14 @@
     .cover.game { background: linear-gradient(135deg,#e7f6f0,#e8f0ff); }
     .cover.data { background: linear-gradient(135deg,#fff1e6,#fff8ec); }
     .cover.web { background: linear-gradient(135deg,#f0eaff,#f8f3ff); }
-    .project-body { padding: 28px; display: grid; grid-template-columns: minmax(240px, .78fr) minmax(0, 1.45fr); grid-template-areas: "top gallery" "title gallery" "description gallery" "chips gallery" "actions gallery"; column-gap: 34px; row-gap: 10px; align-items: start; }
+    .project-body { padding: 28px; display: grid; grid-template-columns: minmax(240px, .78fr) minmax(0, 1.45fr); grid-template-areas: "top gallery" "title gallery" "description gallery" "responsibilities gallery" "chips gallery" "actions gallery"; column-gap: 34px; row-gap: 10px; align-items: start; }
     .project-body > .project-top { grid-area: top; }
     .project-body > h3 { grid-area: title; font-size: 23px; margin: 4px 0 0; }
     .project-body > p { grid-area: description; font-size: 14px; line-height: 1.75; }
+    .project-body > .project-responsibilities { grid-area: responsibilities; color: var(--muted); font-size: 12px; line-height: 1.65; }
+    .project-responsibilities h4 { margin: 0 0 4px; color: var(--ink); font-size: 12px; }
+    .project-responsibilities ul { margin: 0; padding-left: 18px; }
+    .project-responsibilities li + li { margin-top: 3px; }
     .project-body > .gallery { grid-area: gallery; }
     .project-body > .chips { grid-area: chips; margin-top: 4px; }
     .project-body > .project-actions { grid-area: actions; align-self: end; padding-top: 12px; }
@@ -114,7 +118,7 @@
     @media (max-width: 820px) {
       .hero { grid-template-columns: 1fr; padding-top: 60px; }
       .profile-card { max-width: 480px; }
-      .project-body { grid-template-columns: 1fr; grid-template-areas: "top" "title" "description" "gallery" "chips" "actions"; row-gap: 10px; }
+      .project-body { grid-template-columns: 1fr; grid-template-areas: "top" "title" "description" "responsibilities" "gallery" "chips" "actions"; row-gap: 10px; }
       .gallery { min-height: 310px; }
       nav { gap: 14px; }
     }
@@ -188,6 +192,13 @@
             <div class="project-top"><span class="tag">Web & Software</span><span class="year">2025</span></div>
             <h3>CODEX — Hotel Self Check-In</h3>
             <p>A hotel self check-in concept that lets guests enter their details, select a room, complete OTP verification and upload required documents. Includes an AI chatbot and interactive room selection.</p>
+            <div class="project-responsibilities">
+              <h4>My Responsibilities</h4>
+              <ul>
+                <li>Developed the frontend using HTML, CSS, and JavaScript.</li>
+                <li>Implemented guest information forms and room selection.</li>
+              </ul>
+            </div>
             <div class="gallery" aria-label="codex project screenshots">
               <button type="button" aria-label="Open screenshot 1">
                     <img src="assets/codex-1.png" alt="CODEX screenshot 1">
@@ -234,6 +245,14 @@
             <div class="project-top"><span class="tag">Game Development</span><span class="year">2025</span></div>
             <h3>Unity — Endless Runner Game</h3>
             <p>A game development project showcasing gameplay and interactive mechanics. This project is presented as a video demonstration.</p>
+            <div class="project-responsibilities">
+              <h4>My Responsibilities</h4>
+              <ul>
+                <li>Designed the game concept and gameplay.</li>
+                <li>Developed the game using Unity.</li>
+                <li>Implemented gameplay mechanics and interactive features.</li>
+              </ul>
+            </div>
             <div class="gallery" aria-label="unity-game project screenshots">
               <button type="button" aria-label="Open screenshot 1">
                     <img src="assets/game-1.png" alt="unity-game screenshot 1">
@@ -280,6 +299,14 @@
             <div class="project-top"><span class="tag">UI/UX Design</span><span class="year">2024</span></div>
             <h3>Food Delivery App — UI/UX</h3>
             <p>A food delivery interface concept created in Figma, focusing on clear navigation and a straightforward ordering experience.</p>
+            <div class="project-responsibilities">
+              <h4>My Responsibilities</h4>
+              <ul>
+                <li>Designed the food delivery website layout using Figma.</li>
+                <li>Created screen layouts and navigation flows.</li>
+                <li>Focused on making the ordering process simple and user-friendly.</li>
+              </ul>
+            </div>
             <div class="gallery" aria-label="food-delivery-ui project screenshots">
               <button type="button" aria-label="Open screenshot 1">
                     <img src="assets/Figma-1.png" alt="food-delivery-ui screenshot 1">
